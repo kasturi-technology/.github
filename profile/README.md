@@ -13,6 +13,7 @@ Headquartered at Phileo Damansara 1, Petaling Jaya, Selangor, Kasturi Technology
 ## Open-Source MIT Planning Repositories
 - **[malaysia-meeting-room-av-standards](https://github.com/kasturi-technology/malaysia-meeting-room-av-standards)** — Markdown + JSON reference for camera FOV cones, microphone coverage, glass-room acoustic targets, and floor-box rough-in checklists.
 - **[led-video-wall-pixel-pitch-calculator](https://github.com/kasturi-technology/led-video-wall-pixel-pitch-calculator)** — Zero-dependency JavaScript formula module and CLI for indoor LED resolution, exact 16:9 cabinet grids, viewing distance, and power calculations.
+- **[malaysia-corporate-av-rfp-templates](https://github.com/kasturi-technology/malaysia-corporate-av-rfp-templates)** — Copy-paste corporate RFP and tender specification templates for Huddle/Meeting Rooms, Executive Boardrooms (DSP/Acoustics), Indoor LED Video Walls, and Malaysia SIRIM-MCMC/SLA schedules.
 
 ---
 
